@@ -1,6 +1,7 @@
 {
     "name": "helmut-cloud-catalog",
     "version": "1.0.0",
+    "license": "MIT",
     "description": "Base for node catalogs of the helmut.cloud platform",
     "main": "index.js",
     "directories": {
@@ -28,7 +29,6 @@
         "blueprint"
     ],
     "author": "MoovIT Software Products GmbH",
-    "license": "ISC",
     "bugs": {
         "url": "https://github.com/moovit-sp-gmbh/helmut.cloud-catalog/issues"
     },
